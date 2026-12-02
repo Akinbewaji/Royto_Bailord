@@ -1,0 +1,6 @@
+{
+  "name": "Bailord",
+  "description": "Bailord - Premium lifestyle and tech essentials storefront with seamless checkout, Neon database persistence, Mailgun order confirmation, and Google authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
